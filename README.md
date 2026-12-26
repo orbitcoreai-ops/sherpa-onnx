@@ -363,6 +363,10 @@ for 新一代 Kaldi **微信交流群** and **QQ 交流群**.
 
 ## Projects using sherpa-onnx
 
+### [OrbitCore AI](https://orbitcoreai.app)
+
+> AI assistant for Windows 11 that runs open models on the PC. It uses the sherpa-onnx Python package on the CPU for voice activity detection (Silero VAD) and to turn speech and recordings into text with NVIDIA Parakeet TDT 0.6B v2 (int8). Free, closed source, in beta.
+
 ### [x2-interaction-robot](https://github.com/AgibotTech/x2-interaction-robot)
 
 > An open-source interaction stack for the X2 robot. It uses sherpa-onnx's Python
